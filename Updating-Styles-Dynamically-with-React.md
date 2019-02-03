@@ -2,9 +2,6 @@ In most cases, the CSS styling is done within a separate CSS file and referenced
 
 In this case, the styling property can be overridden dynamically. See the format used [here](https://github.com/tonyOreglia/react/blob/master/chess-board/src/index.js#L11) 
 
-In this case, the background property is changed to emphasize a square that has been clicked: 
-
-![](https://drive.google.com/file/d/1QLM7ITT6ojPUu4v8bH9c_uBuqe4LMzrB/view?usp=sharing)
-
+In this case, the background property is changed to emphasize a square that has been clicked.
 
 Here is a good, more general reference regarding dynamic styles with React native: https://medium.com/@henrytran/basics-dynamic-styles-with-react-react-native-29f41e552164
