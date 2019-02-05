@@ -4,7 +4,6 @@ $ npx create-react-app react-chess-ui
 ```
 
 ## Good Introduction Material
-* Fullstack React: The Complete Guide to REactJS and Friends
 * [ReactJS Conceptual Tutorial](https://reactjs.org/docs/getting-started.html) 
 * [ReactJS Practical Tutorial](https://reactjs.org/tutorial/tutorial.html)
 * [React Best Practices (Video)](https://www.youtube.com/watch?v=x7cQ3mrcKaY)
