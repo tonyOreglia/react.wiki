@@ -1,18 +1,41 @@
-This is a summary of major concepts from the first chapter of `FULLSTACK REACT: The Complete Guide to ReactJS and Friends`
+This is a summary of major concepts learned whilst reading the first chapter of `FULLSTACK REACT: The Complete Guide to ReactJS and Friends` (titled `Your first React Web Applications`) and doing the official React introduction tutorial, [here](https://reactjs.org/tutorial/tutorial.html). 
 
-Part I, chapter 1 is titled `Your first React Web Applications`
 
 ### Important Concepts 
 # React Component 
-Components are a cetral concept in React. A React component is a UI component. 
+Components are a central concept in React. A React component _is_ a UI component. 
 
 There are two classes of components, parent and child. 
 
-React components are standalone. Each component includes it's own markup and view logic. This makes React component easy to reuse. 
+React components are standalone. In other words, each component includes its own markup and view logic. This makes React components easy to reuse. 
 
 React apps are generally organized around components. Thus, a React app is generally talked about in a Component centric way. 
 
-**React components can render other React components.** 
+From the code perspective, a React component is a Javascript class that extends React.Component. An example component from the simple [chess UI](https://github.com/tonyOreglia/react/tree/master/chess-board) I've worked on
+
+```
+class Game extends React.Component {
+  constructor(props) {
+    super(props);
+    const blackStartingPos = [
+      '♜', '♞', '♝', '♛', '♚', '♝', '♞', '♜',
+      '♟', '♟', '♟', '♟', '♟', '♟', '♟', '♟']
+    const whiteStartingPos = [
+      '♙', '♙', '♙', '♙', '♙', '♙', '♙', '♙',
+      '♖', '♘', '♗', '♕', '♔', '♗', '♘', '♖']
+    this.state = {
+      history: [{
+        squares: blackStartingPos.concat(Array(32).fill(null), whiteStartingPos)
+      }],
+      stepNumber: 0,
+      selectedSq: null
+    };
+  }
+```
+
+A component class only needs one member function, namely, `render()`. Notice the state and Props referenced in the code above. More on these concepts below. 
+
+Key Concept: **React components can render other React components.** 
 
 ### Data Object Model 
 
