@@ -13,7 +13,7 @@ React apps are generally organized around components. Thus, a React app is gener
 
 From the code perspective, a React component is a Javascript class that extends React.Component. An example component from the simple [chess UI](https://github.com/tonyOreglia/react/tree/master/chess-board) I've worked on
 
-```
+```javascript
 class Game extends React.Component {
   constructor(props) {
     super(props);
