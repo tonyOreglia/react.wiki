@@ -6,7 +6,7 @@ In this case, the styling property can be overridden dynamically. For example (w
     {props.value}
   </button>
 ```
-[REF](https://github.com/tonyOreglia/react/blob/3cacf203fec7fa08a3aae5d86a8e8f9a08710f88/chess-board/src/index.js#L13) 
+REF: [here](https://github.com/tonyOreglia/react/blob/3cacf203fec7fa08a3aae5d86a8e8f9a08710f88/chess-board/src/index.js#L13) 
 
 In this case, the background property is changed to emphasize a square that has been clicked.
 
