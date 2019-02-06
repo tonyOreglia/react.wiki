@@ -1,4 +1,8 @@
-This is a summary of major concepts learned whilst reading the first chapter of `FULLSTACK REACT: The Complete Guide to ReactJS and Friends` (titled `Your first React Web Applications`) and doing the official React introduction tutorial, [here](https://reactjs.org/tutorial/tutorial.html). 
+This is a summary of major concepts learned whilst
+* reading the first chapter of `FULLSTACK REACT: The Complete Guide to ReactJS and Friends` (titled `Your first React Web Applications`)
+* Completing the official React introduction tutorial, [here](https://reactjs.org/tutorial/tutorial.html)
+[REF](https://github.com/tonyOreglia/react/tree/master/tic-tac-toe) 
+* And susbsequently working on my own basic React app [here](https://github.com/tonyOreglia/react/tree/master/chess-board) 
 
 
 ### Important Concepts 
